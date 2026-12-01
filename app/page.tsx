@@ -1,29 +1,37 @@
 import Navbar from "./components/Navbar";
-import HeroSection from "./components/HeroSection";
-import PainSection from "./components/PainSection";
-import WhySection from "./components/WhySection";
-import FeaturesSection from "./components/FeaturesSection";
-import DashboardSection from "./components/DashboardSection";
-import BenefitsSection from "./components/BenefitsSection";
-import ForWhoSection from "./components/ForWhoSection";
-import CTASection from "./components/CTASection";
+import Hero from "./components/Hero";
+import Marquee from "./components/Marquee";
+import BeforeAfterSection from "./components/BeforeAfterSection";
+import CalculatorSection from "./components/CalculatorSection";
+import Features from "./components/Features";
+import Why from "./components/Why";
+import ForWho from "./components/ForWho";
+import HowItWorks from "./components/HowItWorks";
+import Faq from "./components/Faq";
+import FinalCta from "./components/FinalCta";
 import Footer from "./components/Footer";
+import MobileCta from "./components/MobileCta";
+import RevealObserver from "./components/RevealObserver";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1" style={{ background: '#000a14', color: '#e8f4ff' }}>
+    <>
       <Navbar />
       <main className="flex-1">
-        <HeroSection />
-        <PainSection />
-        <WhySection />
-        <FeaturesSection />
-        <DashboardSection />
-        <BenefitsSection />
-        <ForWhoSection />
-        <CTASection />
+        <Hero />
+        <Marquee />
+        <BeforeAfterSection />
+        <CalculatorSection />
+        <Features />
+        <Why />
+        <ForWho />
+        <HowItWorks />
+        <Faq />
+        <FinalCta />
       </main>
       <Footer />
-    </div>
+      <MobileCta />
+      <RevealObserver />
+    </>
   );
 }
